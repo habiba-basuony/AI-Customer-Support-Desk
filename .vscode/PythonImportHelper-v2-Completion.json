@@ -9,6 +9,15 @@
         "documentation": {}
     },
     {
+        "label": "numpy",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "numpy",
+        "description": "numpy",
+        "detail": "numpy",
+        "documentation": {}
+    },
+    {
         "label": "matplotlib.pyplot",
         "kind": 6,
         "isExtraImport": true,
@@ -27,6 +36,46 @@
         "documentation": {}
     },
     {
+        "label": "Counter",
+        "importPath": "collections",
+        "description": "collections",
+        "isExtraImport": true,
+        "detail": "collections",
+        "documentation": {}
+    },
+    {
+        "label": "CountVectorizer",
+        "importPath": "sklearn.feature_extraction.text",
+        "description": "sklearn.feature_extraction.text",
+        "isExtraImport": true,
+        "detail": "sklearn.feature_extraction.text",
+        "documentation": {}
+    },
+    {
+        "label": "TfidfVectorizer",
+        "importPath": "sklearn.feature_extraction.text",
+        "description": "sklearn.feature_extraction.text",
+        "isExtraImport": true,
+        "detail": "sklearn.feature_extraction.text",
+        "documentation": {}
+    },
+    {
+        "label": "TfidfVectorizer",
+        "importPath": "sklearn.feature_extraction.text",
+        "description": "sklearn.feature_extraction.text",
+        "isExtraImport": true,
+        "detail": "sklearn.feature_extraction.text",
+        "documentation": {}
+    },
+    {
+        "label": "TfidfVectorizer",
+        "importPath": "sklearn.feature_extraction.text",
+        "description": "sklearn.feature_extraction.text",
+        "isExtraImport": true,
+        "detail": "sklearn.feature_extraction.text",
+        "documentation": {}
+    },
+    {
         "label": "os",
         "kind": 6,
         "isExtraImport": true,
@@ -36,31 +85,31 @@
         "documentation": {}
     },
     {
-        "label": "TfidfVectorizer",
-        "importPath": "sklearn.feature_extraction.text",
-        "description": "sklearn.feature_extraction.text",
-        "isExtraImport": true,
-        "detail": "sklearn.feature_extraction.text",
-        "documentation": {}
-    },
-    {
-        "label": "TfidfVectorizer",
-        "importPath": "sklearn.feature_extraction.text",
-        "description": "sklearn.feature_extraction.text",
-        "isExtraImport": true,
-        "detail": "sklearn.feature_extraction.text",
-        "documentation": {}
-    },
-    {
-        "label": "TfidfVectorizer",
-        "importPath": "sklearn.feature_extraction.text",
-        "description": "sklearn.feature_extraction.text",
-        "isExtraImport": true,
-        "detail": "sklearn.feature_extraction.text",
-        "documentation": {}
-    },
-    {
         "label": "train_test_split",
+        "importPath": "sklearn.model_selection",
+        "description": "sklearn.model_selection",
+        "isExtraImport": true,
+        "detail": "sklearn.model_selection",
+        "documentation": {}
+    },
+    {
+        "label": "cross_val_score",
+        "importPath": "sklearn.model_selection",
+        "description": "sklearn.model_selection",
+        "isExtraImport": true,
+        "detail": "sklearn.model_selection",
+        "documentation": {}
+    },
+    {
+        "label": "StratifiedKFold",
+        "importPath": "sklearn.model_selection",
+        "description": "sklearn.model_selection",
+        "isExtraImport": true,
+        "detail": "sklearn.model_selection",
+        "documentation": {}
+    },
+    {
+        "label": "RandomizedSearchCV",
         "importPath": "sklearn.model_selection",
         "description": "sklearn.model_selection",
         "isExtraImport": true,
@@ -148,6 +197,30 @@
         "documentation": {}
     },
     {
+        "label": "confusion_matrix",
+        "importPath": "sklearn.metrics",
+        "description": "sklearn.metrics",
+        "isExtraImport": true,
+        "detail": "sklearn.metrics",
+        "documentation": {}
+    },
+    {
+        "label": "roc_auc_score",
+        "importPath": "sklearn.metrics",
+        "description": "sklearn.metrics",
+        "isExtraImport": true,
+        "detail": "sklearn.metrics",
+        "documentation": {}
+    },
+    {
+        "label": "label_binarize",
+        "importPath": "sklearn.preprocessing",
+        "description": "sklearn.preprocessing",
+        "isExtraImport": true,
+        "detail": "sklearn.preprocessing",
+        "documentation": {}
+    },
+    {
         "label": "SentenceTransformer",
         "importPath": "sentence_transformers",
         "description": "sentence_transformers",
@@ -208,15 +281,6 @@
         "documentation": {}
     },
     {
-        "label": "numpy",
-        "kind": 6,
-        "isExtraImport": true,
-        "importPath": "numpy",
-        "description": "numpy",
-        "detail": "numpy",
-        "documentation": {}
-    },
-    {
         "label": "cosine_similarity",
         "importPath": "sklearn.metrics.pairwise",
         "description": "sklearn.metrics.pairwise",
@@ -238,6 +302,15 @@
         "description": "groq",
         "isExtraImport": true,
         "detail": "groq",
+        "documentation": {}
+    },
+    {
+        "label": "string",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "string",
+        "description": "string",
+        "detail": "string",
         "documentation": {}
     },
     {
@@ -277,8 +350,35 @@
         "kind": 2,
         "importPath": "src.eda",
         "description": "src.eda",
-        "peekOfCode": "def perform_eda(df, output_dir=\"plots\"):\n    os.makedirs(output_dir, exist_ok=True)\n    print(\"--- Starting Exploratory Data Analysis (EDA) ---\")\n    # 1. Data Understanding\n    print(\"[*] Data Shape:\", df.shape)\n    missing = df.isnull().sum()\n    print(\"[*] Missing Values:\\n\", missing[missing > 0])\n    print(\"[*] Duplicates:\", df.duplicated().sum())\n    # 2. Target Analysis\n    plt.figure(figsize=(10, 6))",
+        "peekOfCode": "def perform_eda(df, output_dir=\"plots\"):\n    os.makedirs(output_dir, exist_ok=True)\n    print(\"--- Starting Exploratory Data Analysis (EDA) ---\")\n    # ------------------------------------------------------------------\n    # 1. Data Understanding\n    # ------------------------------------------------------------------\n    print(\"[*] Data Shape:\", df.shape)\n    print(\"[*] Data Types:\\n\", df.dtypes)\n    missing = df.isnull().sum()\n    print(\"[*] Missing Values:\\n\", missing[missing > 0] if missing.sum() > 0 else \"None\")",
         "detail": "src.eda",
+        "documentation": {}
+    },
+    {
+        "label": "plot_confusion_matrix",
+        "kind": 2,
+        "importPath": "src.models",
+        "description": "src.models",
+        "peekOfCode": "def plot_confusion_matrix(y_test, y_pred, model_name, output_dir=\"plots\"):\n    os.makedirs(output_dir, exist_ok=True)\n    labels = sorted(set(y_test))\n    cm = confusion_matrix(y_test, y_pred, labels=labels)\n    plt.figure(figsize=(8, 6))\n    sns.heatmap(cm, annot=True, fmt='d', cmap='Blues',\n                xticklabels=labels, yticklabels=labels)\n    plt.title(f'Confusion Matrix - {model_name}')\n    plt.ylabel('True Label')\n    plt.xlabel('Predicted Label')",
+        "detail": "src.models",
+        "documentation": {}
+    },
+    {
+        "label": "compute_roc_auc",
+        "kind": 2,
+        "importPath": "src.models",
+        "description": "src.models",
+        "peekOfCode": "def compute_roc_auc(y_test, y_score, classes):\n    y_bin = label_binarize(y_test, classes=classes)\n    if y_bin.shape[1] == 1:\n        return None\n    try:\n        score = roc_auc_score(y_bin, y_score, multi_class='ovr', average='macro')\n        return score\n    except Exception:\n        return None\ndef plot_model_comparison(results, output_dir=\"plots\"):",
+        "detail": "src.models",
+        "documentation": {}
+    },
+    {
+        "label": "plot_model_comparison",
+        "kind": 2,
+        "importPath": "src.models",
+        "description": "src.models",
+        "peekOfCode": "def plot_model_comparison(results, output_dir=\"plots\"):\n    os.makedirs(output_dir, exist_ok=True)\n    df_results = pd.DataFrame(results).T\n    df_results = df_results.sort_values('Accuracy', ascending=False)\n    print(\"\\n--- Model Comparison Table ---\")\n    print(df_results.to_string())\n    plt.figure(figsize=(10, 6))\n    colors = ['#2196F3' if i == 0 else '#90CAF9' for i in range(len(df_results))]\n    bars = plt.barh(df_results.index, df_results['Accuracy'] * 100, color=colors)\n    plt.xlabel('Accuracy (%)')",
+        "detail": "src.models",
         "documentation": {}
     },
     {
@@ -286,7 +386,7 @@
         "kind": 2,
         "importPath": "src.models",
         "description": "src.models",
-        "peekOfCode": "def train_classical_models(X_train, X_test, y_train, y_test):\n    print(\"\\n--- Training Classical ML Models ---\")\n    models = {\n        'Logistic Regression': LogisticRegression(max_iter=2000, class_weight='balanced', random_state=42),\n        'SVM': SVC(kernel='linear', class_weight='balanced', random_state=42),\n        'KNN': KNeighborsClassifier(),\n        'Decision Tree': DecisionTreeClassifier(class_weight='balanced', random_state=42),\n        'Random Forest': RandomForestClassifier(n_estimators=200, random_state=42, n_jobs=-1),\n        'AdaBoost': AdaBoostClassifier(random_state=42)\n    }",
+        "peekOfCode": "def train_classical_models(X_train, X_test, y_train, y_test, output_dir=\"plots\"):\n    print(\"\\n--- Training Classical ML Models ---\")\n    classes = sorted(y_train.unique())\n    models = {\n        'Logistic Regression': LogisticRegression(max_iter=2000, class_weight='balanced',\n                                                   random_state=42),\n        'SVM': SVC(kernel='linear', class_weight='balanced', random_state=42,\n                   probability=True),\n        'KNN': KNeighborsClassifier(),\n        'Decision Tree': DecisionTreeClassifier(class_weight='balanced', random_state=42),",
         "detail": "src.models",
         "documentation": {}
     },
@@ -295,7 +395,7 @@
         "kind": 2,
         "importPath": "src.models",
         "description": "src.models",
-        "peekOfCode": "def run_bert_bonus(df, target_col='Ticket Type', text_col='Full_Text'):\n    print(\"\\n--- Executing BERT Bonus Pipeline ---\")\n    print(\"Loading SentenceTransformer model (all-mpnet-base-v2)...\")\n    try:\n        bert_model = SentenceTransformer('all-mpnet-base-v2')\n    except Exception as e:\n        print(f\"Error loading BERT model: {e}\")\n        return\n    print(\"Encoding text to 768-dim vectors. This may take a moment...\")\n    X_bert = bert_model.encode(df[text_col].tolist(), show_progress_bar=True)",
+        "peekOfCode": "def run_bert_bonus(df, target_col='Ticket Type', text_col='Full_Text', output_dir=\"plots\"):\n    print(\"\\n--- Executing BERT Bonus Pipeline ---\")\n    print(\"Loading SentenceTransformer model (all-mpnet-base-v2)...\")\n    try:\n        bert_model = SentenceTransformer('all-mpnet-base-v2')\n    except Exception as e:\n        print(f\"Error loading BERT model: {e}\")\n        return\n    print(\"Encoding text to 768-dim vectors. This may take a moment...\")\n    X_bert = bert_model.encode(df[text_col].tolist(), show_progress_bar=True)",
         "detail": "src.models",
         "documentation": {}
     },
@@ -439,7 +539,7 @@
         "kind": 2,
         "importPath": "main",
         "description": "main",
-        "peekOfCode": "def map_project_targets(row):\n    \"\"\"Map raw Kaggle ticket types to the 4 specific project categories\"\"\"\n    ticket_type = str(row['Ticket Type']).lower()\n    subject = str(row['Ticket Subject']).lower()\n    if 'technical' in ticket_type:\n        return 'Technical'\n    elif 'billing' in ticket_type:\n        return 'Billing'\n    elif 'account' in subject: \n        return 'Account'",
+        "peekOfCode": "def map_project_targets(row):\n    ticket_type = str(row['Ticket Type']).lower()\n    subject = str(row['Ticket Subject']).lower()\n    if 'technical' in ticket_type:\n        return 'Technical'\n    elif 'billing' in ticket_type:\n        return 'Billing'\n    elif 'account' in subject:\n        return 'Account'\n    else:",
         "detail": "main",
         "documentation": {}
     },
@@ -448,7 +548,16 @@
         "kind": 2,
         "importPath": "main",
         "description": "main",
-        "peekOfCode": "def main():\n    print(\"========================================\")\n    print(\"   Customer Support Ticket Classifier   \")\n    print(\"========================================\\n\")\n    # 1. Load Data\n    data_path = 'data/customer_support_tickets.csv'\n    if not os.path.exists(data_path):\n        print(f\"Error: Dataset not found at {data_path}\")\n        return\n    print(\"[1] Loading Data and Mapping Targets...\")",
+        "peekOfCode": "def main():\n    print(\"========================================\")\n    print(\"   Customer Support Ticket Classifier   \")\n    print(\"========================================\\n\")\n    data_path = 'data/customer_support_tickets.csv'\n    if not os.path.exists(data_path):\n        print(f\"Error: Dataset not found at {data_path}\")\n        return\n    print(\"[1] Loading Data and Mapping Targets...\")\n    df = pd.read_csv(data_path)",
+        "detail": "main",
+        "documentation": {}
+    },
+    {
+        "label": "OUTPUT_DIR",
+        "kind": 5,
+        "importPath": "main",
+        "description": "main",
+        "peekOfCode": "OUTPUT_DIR = \"plots\"\ndef map_project_targets(row):\n    ticket_type = str(row['Ticket Type']).lower()\n    subject = str(row['Ticket Subject']).lower()\n    if 'technical' in ticket_type:\n        return 'Technical'\n    elif 'billing' in ticket_type:\n        return 'Billing'\n    elif 'account' in subject:\n        return 'Account'",
         "detail": "main",
         "documentation": {}
     }
