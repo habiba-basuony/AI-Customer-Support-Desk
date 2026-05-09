@@ -20,8 +20,7 @@ Instead of manipulating the data to force a fake high accuracy, this pipeline im
 
 1. **Clone the repository:**
 ```bash
-git clone [https://github.com/YOUR_GITHUB_USERNAME/YOUR_REPO_NAME.git](https://github.com/YOUR_GITHUB_USERNAME/YOUR_REPO_NAME.git)
-cd YOUR_REPO_NAME
+git clone [https://github.com/habiba-basuony/AI-Customer-Support-Desk.git](https://github.com/habiba-basuony/AI-Customer-Support-Desk.git)
 ```
 
 2. **Install dependencies:**
