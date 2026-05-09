@@ -1,0 +1,455 @@
+[
+    {
+        "label": "pandas",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "pandas",
+        "description": "pandas",
+        "detail": "pandas",
+        "documentation": {}
+    },
+    {
+        "label": "matplotlib.pyplot",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "matplotlib.pyplot",
+        "description": "matplotlib.pyplot",
+        "detail": "matplotlib.pyplot",
+        "documentation": {}
+    },
+    {
+        "label": "seaborn",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "seaborn",
+        "description": "seaborn",
+        "detail": "seaborn",
+        "documentation": {}
+    },
+    {
+        "label": "os",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "os",
+        "description": "os",
+        "detail": "os",
+        "documentation": {}
+    },
+    {
+        "label": "TfidfVectorizer",
+        "importPath": "sklearn.feature_extraction.text",
+        "description": "sklearn.feature_extraction.text",
+        "isExtraImport": true,
+        "detail": "sklearn.feature_extraction.text",
+        "documentation": {}
+    },
+    {
+        "label": "TfidfVectorizer",
+        "importPath": "sklearn.feature_extraction.text",
+        "description": "sklearn.feature_extraction.text",
+        "isExtraImport": true,
+        "detail": "sklearn.feature_extraction.text",
+        "documentation": {}
+    },
+    {
+        "label": "TfidfVectorizer",
+        "importPath": "sklearn.feature_extraction.text",
+        "description": "sklearn.feature_extraction.text",
+        "isExtraImport": true,
+        "detail": "sklearn.feature_extraction.text",
+        "documentation": {}
+    },
+    {
+        "label": "train_test_split",
+        "importPath": "sklearn.model_selection",
+        "description": "sklearn.model_selection",
+        "isExtraImport": true,
+        "detail": "sklearn.model_selection",
+        "documentation": {}
+    },
+    {
+        "label": "train_test_split",
+        "importPath": "sklearn.model_selection",
+        "description": "sklearn.model_selection",
+        "isExtraImport": true,
+        "detail": "sklearn.model_selection",
+        "documentation": {}
+    },
+    {
+        "label": "LogisticRegression",
+        "importPath": "sklearn.linear_model",
+        "description": "sklearn.linear_model",
+        "isExtraImport": true,
+        "detail": "sklearn.linear_model",
+        "documentation": {}
+    },
+    {
+        "label": "LogisticRegression",
+        "importPath": "sklearn.linear_model",
+        "description": "sklearn.linear_model",
+        "isExtraImport": true,
+        "detail": "sklearn.linear_model",
+        "documentation": {}
+    },
+    {
+        "label": "SVC",
+        "importPath": "sklearn.svm",
+        "description": "sklearn.svm",
+        "isExtraImport": true,
+        "detail": "sklearn.svm",
+        "documentation": {}
+    },
+    {
+        "label": "KNeighborsClassifier",
+        "importPath": "sklearn.neighbors",
+        "description": "sklearn.neighbors",
+        "isExtraImport": true,
+        "detail": "sklearn.neighbors",
+        "documentation": {}
+    },
+    {
+        "label": "DecisionTreeClassifier",
+        "importPath": "sklearn.tree",
+        "description": "sklearn.tree",
+        "isExtraImport": true,
+        "detail": "sklearn.tree",
+        "documentation": {}
+    },
+    {
+        "label": "RandomForestClassifier",
+        "importPath": "sklearn.ensemble",
+        "description": "sklearn.ensemble",
+        "isExtraImport": true,
+        "detail": "sklearn.ensemble",
+        "documentation": {}
+    },
+    {
+        "label": "AdaBoostClassifier",
+        "importPath": "sklearn.ensemble",
+        "description": "sklearn.ensemble",
+        "isExtraImport": true,
+        "detail": "sklearn.ensemble",
+        "documentation": {}
+    },
+    {
+        "label": "accuracy_score",
+        "importPath": "sklearn.metrics",
+        "description": "sklearn.metrics",
+        "isExtraImport": true,
+        "detail": "sklearn.metrics",
+        "documentation": {}
+    },
+    {
+        "label": "classification_report",
+        "importPath": "sklearn.metrics",
+        "description": "sklearn.metrics",
+        "isExtraImport": true,
+        "detail": "sklearn.metrics",
+        "documentation": {}
+    },
+    {
+        "label": "SentenceTransformer",
+        "importPath": "sentence_transformers",
+        "description": "sentence_transformers",
+        "isExtraImport": true,
+        "detail": "sentence_transformers",
+        "documentation": {}
+    },
+    {
+        "label": "warnings",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "warnings",
+        "description": "warnings",
+        "detail": "warnings",
+        "documentation": {}
+    },
+    {
+        "label": "re",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "re",
+        "description": "re",
+        "detail": "re",
+        "documentation": {}
+    },
+    {
+        "label": "nltk",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "nltk",
+        "description": "nltk",
+        "detail": "nltk",
+        "documentation": {}
+    },
+    {
+        "label": "stopwords",
+        "importPath": "nltk.corpus",
+        "description": "nltk.corpus",
+        "isExtraImport": true,
+        "detail": "nltk.corpus",
+        "documentation": {}
+    },
+    {
+        "label": "WordNetLemmatizer",
+        "importPath": "nltk.stem",
+        "description": "nltk.stem",
+        "isExtraImport": true,
+        "detail": "nltk.stem",
+        "documentation": {}
+    },
+    {
+        "label": "gradio",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "gradio",
+        "description": "gradio",
+        "detail": "gradio",
+        "documentation": {}
+    },
+    {
+        "label": "numpy",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "numpy",
+        "description": "numpy",
+        "detail": "numpy",
+        "documentation": {}
+    },
+    {
+        "label": "cosine_similarity",
+        "importPath": "sklearn.metrics.pairwise",
+        "description": "sklearn.metrics.pairwise",
+        "isExtraImport": true,
+        "detail": "sklearn.metrics.pairwise",
+        "documentation": {}
+    },
+    {
+        "label": "load_dotenv",
+        "importPath": "dotenv",
+        "description": "dotenv",
+        "isExtraImport": true,
+        "detail": "dotenv",
+        "documentation": {}
+    },
+    {
+        "label": "Groq",
+        "importPath": "groq",
+        "description": "groq",
+        "isExtraImport": true,
+        "detail": "groq",
+        "documentation": {}
+    },
+    {
+        "label": "perform_eda",
+        "importPath": "src.eda",
+        "description": "src.eda",
+        "isExtraImport": true,
+        "detail": "src.eda",
+        "documentation": {}
+    },
+    {
+        "label": "clean_text",
+        "importPath": "src.preprocessing",
+        "description": "src.preprocessing",
+        "isExtraImport": true,
+        "detail": "src.preprocessing",
+        "documentation": {}
+    },
+    {
+        "label": "train_classical_models",
+        "importPath": "src.models",
+        "description": "src.models",
+        "isExtraImport": true,
+        "detail": "src.models",
+        "documentation": {}
+    },
+    {
+        "label": "run_bert_bonus",
+        "importPath": "src.models",
+        "description": "src.models",
+        "isExtraImport": true,
+        "detail": "src.models",
+        "documentation": {}
+    },
+    {
+        "label": "perform_eda",
+        "kind": 2,
+        "importPath": "src.eda",
+        "description": "src.eda",
+        "peekOfCode": "def perform_eda(df, output_dir=\"plots\"):\n    os.makedirs(output_dir, exist_ok=True)\n    print(\"--- Starting Exploratory Data Analysis (EDA) ---\")\n    # 1. Data Understanding\n    print(\"[*] Data Shape:\", df.shape)\n    missing = df.isnull().sum()\n    print(\"[*] Missing Values:\\n\", missing[missing > 0])\n    print(\"[*] Duplicates:\", df.duplicated().sum())\n    # 2. Target Analysis\n    plt.figure(figsize=(10, 6))",
+        "detail": "src.eda",
+        "documentation": {}
+    },
+    {
+        "label": "train_classical_models",
+        "kind": 2,
+        "importPath": "src.models",
+        "description": "src.models",
+        "peekOfCode": "def train_classical_models(X_train, X_test, y_train, y_test):\n    print(\"\\n--- Training Classical ML Models ---\")\n    models = {\n        'Logistic Regression': LogisticRegression(max_iter=2000, class_weight='balanced', random_state=42),\n        'SVM': SVC(kernel='linear', class_weight='balanced', random_state=42),\n        'KNN': KNeighborsClassifier(),\n        'Decision Tree': DecisionTreeClassifier(class_weight='balanced', random_state=42),\n        'Random Forest': RandomForestClassifier(n_estimators=200, random_state=42, n_jobs=-1),\n        'AdaBoost': AdaBoostClassifier(random_state=42)\n    }",
+        "detail": "src.models",
+        "documentation": {}
+    },
+    {
+        "label": "run_bert_bonus",
+        "kind": 2,
+        "importPath": "src.models",
+        "description": "src.models",
+        "peekOfCode": "def run_bert_bonus(df, target_col='Ticket Type', text_col='Full_Text'):\n    print(\"\\n--- Executing BERT Bonus Pipeline ---\")\n    print(\"Loading SentenceTransformer model (all-mpnet-base-v2)...\")\n    try:\n        bert_model = SentenceTransformer('all-mpnet-base-v2')\n    except Exception as e:\n        print(f\"Error loading BERT model: {e}\")\n        return\n    print(\"Encoding text to 768-dim vectors. This may take a moment...\")\n    X_bert = bert_model.encode(df[text_col].tolist(), show_progress_bar=True)",
+        "detail": "src.models",
+        "documentation": {}
+    },
+    {
+        "label": "clean_text",
+        "kind": 2,
+        "importPath": "src.preprocessing",
+        "description": "src.preprocessing",
+        "peekOfCode": "def clean_text(text):\n    # 1. Lowercase\n    text = str(text).lower()\n    # 2. Remove noise (URLs, HTML tags, special characters, and numbers)\n    text = re.sub(r'http\\S+|www\\S+|https\\S+', '', text, flags=re.MULTILINE)\n    text = re.sub(r'<.*?>', '', text)\n    text = re.sub(r'[^a-z\\s]', '', text)\n    # 3. Tokenize\n    words = nltk.word_tokenize(text)\n    # 4. Remove stop words & 5. Lemmatize",
+        "detail": "src.preprocessing",
+        "documentation": {}
+    },
+    {
+        "label": "lemmatizer",
+        "kind": 5,
+        "importPath": "src.preprocessing",
+        "description": "src.preprocessing",
+        "peekOfCode": "lemmatizer = WordNetLemmatizer()\nstop_words = set(stopwords.words('english'))\n# Add domain-specific stop words to reduce noise\ncustom_stop_words = {'productpurchased', 'im', 'issue', 'please', 'assist', 'thanks', 'thank'}\nstop_words = stop_words.union(custom_stop_words)\ndef clean_text(text):\n    # 1. Lowercase\n    text = str(text).lower()\n    # 2. Remove noise (URLs, HTML tags, special characters, and numbers)\n    text = re.sub(r'http\\S+|www\\S+|https\\S+', '', text, flags=re.MULTILINE)",
+        "detail": "src.preprocessing",
+        "documentation": {}
+    },
+    {
+        "label": "stop_words",
+        "kind": 5,
+        "importPath": "src.preprocessing",
+        "description": "src.preprocessing",
+        "peekOfCode": "stop_words = set(stopwords.words('english'))\n# Add domain-specific stop words to reduce noise\ncustom_stop_words = {'productpurchased', 'im', 'issue', 'please', 'assist', 'thanks', 'thank'}\nstop_words = stop_words.union(custom_stop_words)\ndef clean_text(text):\n    # 1. Lowercase\n    text = str(text).lower()\n    # 2. Remove noise (URLs, HTML tags, special characters, and numbers)\n    text = re.sub(r'http\\S+|www\\S+|https\\S+', '', text, flags=re.MULTILINE)\n    text = re.sub(r'<.*?>', '', text)",
+        "detail": "src.preprocessing",
+        "documentation": {}
+    },
+    {
+        "label": "custom_stop_words",
+        "kind": 5,
+        "importPath": "src.preprocessing",
+        "description": "src.preprocessing",
+        "peekOfCode": "custom_stop_words = {'productpurchased', 'im', 'issue', 'please', 'assist', 'thanks', 'thank'}\nstop_words = stop_words.union(custom_stop_words)\ndef clean_text(text):\n    # 1. Lowercase\n    text = str(text).lower()\n    # 2. Remove noise (URLs, HTML tags, special characters, and numbers)\n    text = re.sub(r'http\\S+|www\\S+|https\\S+', '', text, flags=re.MULTILINE)\n    text = re.sub(r'<.*?>', '', text)\n    text = re.sub(r'[^a-z\\s]', '', text)\n    # 3. Tokenize",
+        "detail": "src.preprocessing",
+        "documentation": {}
+    },
+    {
+        "label": "stop_words",
+        "kind": 5,
+        "importPath": "src.preprocessing",
+        "description": "src.preprocessing",
+        "peekOfCode": "stop_words = stop_words.union(custom_stop_words)\ndef clean_text(text):\n    # 1. Lowercase\n    text = str(text).lower()\n    # 2. Remove noise (URLs, HTML tags, special characters, and numbers)\n    text = re.sub(r'http\\S+|www\\S+|https\\S+', '', text, flags=re.MULTILINE)\n    text = re.sub(r'<.*?>', '', text)\n    text = re.sub(r'[^a-z\\s]', '', text)\n    # 3. Tokenize\n    words = nltk.word_tokenize(text)",
+        "detail": "src.preprocessing",
+        "documentation": {}
+    },
+    {
+        "label": "map_target",
+        "kind": 2,
+        "importPath": "app",
+        "description": "app",
+        "peekOfCode": "def map_target(row):\n    ticket_type = str(row['Ticket Type']).lower()\n    subject = str(row['Ticket Subject']).lower()\n    if 'technical' in ticket_type: return 'Technical'\n    elif 'billing' in ticket_type: return 'Billing'\n    elif 'account' in subject: return 'Account'\n    else: return 'Other'\ndf['Target'] = df.apply(map_target, axis=1)\n# TF-IDF & Fast ML Model (For initial prediction)\nprint(\"Training ML Classifier & RAG Vectorizer...\")",
+        "detail": "app",
+        "documentation": {}
+    },
+    {
+        "label": "process_ticket",
+        "kind": 2,
+        "importPath": "app",
+        "description": "app",
+        "peekOfCode": "def process_ticket(subject, description):\n    query_text = (str(subject) + \" \") * 3 + str(description)\n    query_vec = tfidf.transform([query_text])\n    # 1. Classical ML Prediction\n    prediction = ml_model.predict(query_vec)[0]\n    # 2. RAG Retrieval (Find top 3 most similar past tickets)\n    similarities = cosine_similarity(query_vec, X_vectors).flatten()\n    top_3_idx = similarities.argsort()[-3:][::-1]\n    context_tickets = \"\"\n    for i, idx in enumerate(top_3_idx):",
+        "detail": "app",
+        "documentation": {}
+    },
+    {
+        "label": "df",
+        "kind": 5,
+        "importPath": "app",
+        "description": "app",
+        "peekOfCode": "df = pd.read_csv('data/customer_support_tickets.csv').drop_duplicates()\ndf['Ticket Subject'] = df['Ticket Subject'].fillna('')\ndf['Ticket Description'] = df['Ticket Description'].fillna('')\ndf['Full_Text'] = (df['Ticket Subject'] + \" \") * 3 + df['Ticket Description']\n# Target Mapping (4 Classes)\ndef map_target(row):\n    ticket_type = str(row['Ticket Type']).lower()\n    subject = str(row['Ticket Subject']).lower()\n    if 'technical' in ticket_type: return 'Technical'\n    elif 'billing' in ticket_type: return 'Billing'",
+        "detail": "app",
+        "documentation": {}
+    },
+    {
+        "label": "df['Full_Text']",
+        "kind": 5,
+        "importPath": "app",
+        "description": "app",
+        "peekOfCode": "df['Full_Text'] = (df['Ticket Subject'] + \" \") * 3 + df['Ticket Description']\n# Target Mapping (4 Classes)\ndef map_target(row):\n    ticket_type = str(row['Ticket Type']).lower()\n    subject = str(row['Ticket Subject']).lower()\n    if 'technical' in ticket_type: return 'Technical'\n    elif 'billing' in ticket_type: return 'Billing'\n    elif 'account' in subject: return 'Account'\n    else: return 'Other'\ndf['Target'] = df.apply(map_target, axis=1)",
+        "detail": "app",
+        "documentation": {}
+    },
+    {
+        "label": "df['Target']",
+        "kind": 5,
+        "importPath": "app",
+        "description": "app",
+        "peekOfCode": "df['Target'] = df.apply(map_target, axis=1)\n# TF-IDF & Fast ML Model (For initial prediction)\nprint(\"Training ML Classifier & RAG Vectorizer...\")\ntfidf = TfidfVectorizer(max_features=5000, ngram_range=(1, 2), stop_words='english')\nX_vectors = tfidf.fit_transform(df['Full_Text'])\ny = df['Target']\n# We use Logistic Regression here because it trains in 1 second for the web app\nml_model = LogisticRegression(max_iter=1000, class_weight='balanced', random_state=42)\nml_model.fit(X_vectors, y)\n# -------------------------------------------------------------",
+        "detail": "app",
+        "documentation": {}
+    },
+    {
+        "label": "tfidf",
+        "kind": 5,
+        "importPath": "app",
+        "description": "app",
+        "peekOfCode": "tfidf = TfidfVectorizer(max_features=5000, ngram_range=(1, 2), stop_words='english')\nX_vectors = tfidf.fit_transform(df['Full_Text'])\ny = df['Target']\n# We use Logistic Regression here because it trains in 1 second for the web app\nml_model = LogisticRegression(max_iter=1000, class_weight='balanced', random_state=42)\nml_model.fit(X_vectors, y)\n# -------------------------------------------------------------\n# 2. Main RAG & LLM Function\n# -------------------------------------------------------------\n# WARNING: Insert your free Groq API key here (https://console.groq.com/keys)",
+        "detail": "app",
+        "documentation": {}
+    },
+    {
+        "label": "X_vectors",
+        "kind": 5,
+        "importPath": "app",
+        "description": "app",
+        "peekOfCode": "X_vectors = tfidf.fit_transform(df['Full_Text'])\ny = df['Target']\n# We use Logistic Regression here because it trains in 1 second for the web app\nml_model = LogisticRegression(max_iter=1000, class_weight='balanced', random_state=42)\nml_model.fit(X_vectors, y)\n# -------------------------------------------------------------\n# 2. Main RAG & LLM Function\n# -------------------------------------------------------------\n# WARNING: Insert your free Groq API key here (https://console.groq.com/keys)\ndef process_ticket(subject, description):",
+        "detail": "app",
+        "documentation": {}
+    },
+    {
+        "label": "y",
+        "kind": 5,
+        "importPath": "app",
+        "description": "app",
+        "peekOfCode": "y = df['Target']\n# We use Logistic Regression here because it trains in 1 second for the web app\nml_model = LogisticRegression(max_iter=1000, class_weight='balanced', random_state=42)\nml_model.fit(X_vectors, y)\n# -------------------------------------------------------------\n# 2. Main RAG & LLM Function\n# -------------------------------------------------------------\n# WARNING: Insert your free Groq API key here (https://console.groq.com/keys)\ndef process_ticket(subject, description):\n    query_text = (str(subject) + \" \") * 3 + str(description)",
+        "detail": "app",
+        "documentation": {}
+    },
+    {
+        "label": "ml_model",
+        "kind": 5,
+        "importPath": "app",
+        "description": "app",
+        "peekOfCode": "ml_model = LogisticRegression(max_iter=1000, class_weight='balanced', random_state=42)\nml_model.fit(X_vectors, y)\n# -------------------------------------------------------------\n# 2. Main RAG & LLM Function\n# -------------------------------------------------------------\n# WARNING: Insert your free Groq API key here (https://console.groq.com/keys)\ndef process_ticket(subject, description):\n    query_text = (str(subject) + \" \") * 3 + str(description)\n    query_vec = tfidf.transform([query_text])\n    # 1. Classical ML Prediction",
+        "detail": "app",
+        "documentation": {}
+    },
+    {
+        "label": "theme",
+        "kind": 5,
+        "importPath": "app",
+        "description": "app",
+        "peekOfCode": "theme = gr.themes.Soft(\n    primary_hue=\"blue\",\n    neutral_hue=\"slate\",\n    font=[gr.themes.GoogleFont(\"Inter\"), \"sans-serif\"]\n)\nwith gr.Blocks(title=\"AI Support Desk\", theme=theme) as demo:\n    # titles\n    gr.Markdown(\"<h1 style='text-align: center;'>🎧 Intelligent Customer Support Desk</h1>\")\n    gr.Markdown(\"<p style='text-align: center; font-size: 16px;'>End-to-End Pipeline: <b>Classical ML</b> for classification ➔ <b>RAG</b> for retrieval ➔ <b>LLM</b> for resolution.</p>\")\n    gr.Markdown(\"---\") ",
+        "detail": "app",
+        "documentation": {}
+    },
+    {
+        "label": "map_project_targets",
+        "kind": 2,
+        "importPath": "main",
+        "description": "main",
+        "peekOfCode": "def map_project_targets(row):\n    \"\"\"Map raw Kaggle ticket types to the 4 specific project categories\"\"\"\n    ticket_type = str(row['Ticket Type']).lower()\n    subject = str(row['Ticket Subject']).lower()\n    if 'technical' in ticket_type:\n        return 'Technical'\n    elif 'billing' in ticket_type:\n        return 'Billing'\n    elif 'account' in subject: \n        return 'Account'",
+        "detail": "main",
+        "documentation": {}
+    },
+    {
+        "label": "main",
+        "kind": 2,
+        "importPath": "main",
+        "description": "main",
+        "peekOfCode": "def main():\n    print(\"========================================\")\n    print(\"   Customer Support Ticket Classifier   \")\n    print(\"========================================\\n\")\n    # 1. Load Data\n    data_path = 'data/customer_support_tickets.csv'\n    if not os.path.exists(data_path):\n        print(f\"Error: Dataset not found at {data_path}\")\n        return\n    print(\"[1] Loading Data and Mapping Targets...\")",
+        "detail": "main",
+        "documentation": {}
+    }
+]
